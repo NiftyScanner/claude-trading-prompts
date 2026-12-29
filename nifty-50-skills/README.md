@@ -132,21 +132,21 @@ Where should I look? It checks 50 charts for one pattern.
 **Hindi (Hinglish, Roman letters)**
 
 ```text
-/bharat-scanner Purana din, file old-day/wall.json.gz, internet nahi. ORB scan do baar: 19 Oct 2026, 09:35 aur 09:50. --no-write --json. Chhoti table: time, kitne chart dekhe, kitne match.
+/bharat-scanner purane din ke 50 charts mein opening range breakout dhoondo, file old-day/wall.json.gz hai. 19 Oct 2026 ko 9:35 tak kitne match hue? aur 9:50 tak? chhoti table mein batao, internet mat use karna
 ```
 
 **English**
 
 ```text
-/bharat-scanner Old day, file old-day/wall.json.gz, no internet. Run the ORB scan twice: 19 Oct 2026, 09:35 and 09:50. --no-write --json. Small table: time, how many charts checked, how many matched.
+/bharat-scanner find opening range breakouts in the 50 charts of an old day, the file is old-day/wall.json.gz. on 19 Oct 2026, how many matched by 9:35? and by 9:50? show me a small table, don't use the internet
 ```
 
-**What we got:** 50 charts checked. 2 matched at 09:35, 8 matched at 09:50.
+**What we got:** 50 charts checked. 2 matched by 9:35, 8 matched by 9:50.
 
 **Check:**
 
-- ORB means opening range breakout. The tool takes the highest price of the first 15 minutes as a line. A chart matches only when a 5-minute candle closes above that line.
-- The table says 50 charts both times.
+- Opening range breakout means this: the tool takes the highest price of the first 15 minutes as a line. A chart matches only when a 5-minute candle closes above that line.
+- We ask "by 9:50" (9:50 tak). If you ask "at 9:50", Claude can count only the charts that are above the line at that minute, and that was 7.
 - A match is a pattern on a chart. It is not a reason to trade.
 
 ## 2. Entry Timer
@@ -156,13 +156,13 @@ When? It waits for a candle to finish.
 **Hindi (Hinglish, Roman letters)**
 
 ```text
-/bharat-entry RELIANCE, file old-day/chart.json. 19 Oct 2026: 09:35 par entry banti hai? Aur 09:50 par? Doosri baar --write. Chhota jawab.
+/bharat-entry RELIANCE ka chart dekho, file old-day/chart.json hai. 19 Oct 2026 ko 9:35 par entry banti thi kya? aur 9:50 par? 9:50 wali save kar lo
 ```
 
 **English**
 
 ```text
-/bharat-entry RELIANCE, file old-day/chart.json. 19 Oct 2026: is there an entry at 09:35? And at 09:50? Second time --write. Short answer.
+/bharat-entry look at the RELIANCE chart, the file is old-day/chart.json. on 19 Oct 2026, was there an entry at 9:35? and at 9:50? save the 9:50 one
 ```
 
 **What we got:** At 09:35: waiting, the price was Rs 8.40 below the line. At 09:50: triggered, because a candle had closed above the line. No order was placed.
@@ -180,13 +180,13 @@ Where do I get out? The stop and the target are written down first.
 **Hindi (Hinglish, Roman letters)**
 
 ```text
-/bharat-exit Isi entry ka plan: stop or-mid, target 1R, --now 19 Oct 2026 09:50, --write. Entry, stop, target, risk ek share par.
+/bharat-exit isi entry ka exit plan banao, time wahi 9:50. stop opening range ke beech mein, target utna hi door. ek share par risk kitna hai? save kar lo, chhoti table mein batao
 ```
 
 **English**
 
 ```text
-/bharat-exit Plan for this same entry: stop or-mid, target 1R, --now 19 Oct 2026 09:50, --write. Entry, stop, target, risk per share.
+/bharat-exit make an exit plan for this same entry, same time 9:50. put the stop in the middle of the opening range and the target just as far away. what's the risk on one share? save it and show me a small table
 ```
 
 **What we got:** Entry 1,227.80, stop 1,215.35, target 1,240.25, risk Rs 12.45 on one share.
@@ -194,7 +194,7 @@ Where do I get out? The stop and the target are written down first.
 **Check:**
 
 - Entry minus stop: 1,227.80 - 1,215.35 = 12.45.
-- `or-mid` puts the stop in the middle of the first 15 minutes' range. `1R` puts the target as far away as the stop.
+- The stop stands in the middle of the first 15 minutes' range. The target is just as far away on the other side.
 - A stop is a plan, not a promise. In a fast market the real price can be worse.
 
 ## 4. Budget Manager
@@ -204,13 +204,13 @@ How many shares fit my loss limit?
 **Hindi (Hinglish, Roman letters)**
 
 ```text
-/bharat-budget Config example se trader/config.json banao, ek trade mein loss max 1,000 rupaye. --now 19 Oct 2026 09:51, --write. Kitne share? Charges na hote toh kitne?
+/bharat-budget ek trade mein 1,000 rupaye se zyada loss nahi chahiye, time 9:51. kitne share le sakte hain? aur charges na hote toh kitne? config nahi hai, example se bana lo aur save karo. bas chhoti table mein jawab do
 ```
 
 **English**
 
 ```text
-/bharat-budget Make trader/config.json from the config example, maximum loss in one trade 1,000 rupees. --now 19 Oct 2026 09:51, --write. How many shares? How many if there were no charges?
+/bharat-budget I don't want to lose more than 1,000 rupees in one trade, time 9:51. how many shares can I take? and how many if there were no charges? there is no config yet, make it from the example and save it. just give me a small table
 ```
 
 **What we got:** 73 shares. Without charges it would be 80.
@@ -228,13 +228,13 @@ Does this order break a rule?
 **Hindi (Hinglish, Roman letters)**
 
 ```text
-/bharat-risk Ye order check karo, --now 19 Oct 2026 09:51, --no-write. Phir copy mein ek share badhao aur dobara check. Table: quantity, loss, PASS ya BLOCK.
+/bharat-risk ye order mere rules mein hai kya? time 9:51. phir ek share badha kar dobara check karo, sirf copy mein. bas chhoti table chahiye, quantity, loss aur PASS ya BLOCK
 ```
 
 **English**
 
 ```text
-/bharat-risk Check this order, --now 19 Oct 2026 09:51, --no-write. Then add one share in a copy and check again. Table: quantity, loss, PASS or BLOCK.
+/bharat-risk is this order inside my rules? time 9:51. then add one share and check again, only in a copy. I just need a small table with quantity, loss and PASS or BLOCK
 ```
 
 **What we got:** 73 shares: loss Rs 987.73, PASS. 74 shares: loss Rs 1,000.26, BLOCK. Only 26 paise over the limit.
@@ -252,13 +252,13 @@ What could have happened next? It plays the rest of the day 10,000 times.
 **Hindi (Hinglish, Roman letters)**
 
 ```text
-/bharat-timemachine Isi plan ko 10,000 baar chalao, history old-day/history.json.gz, --now 19 Oct 2026 09:50 --until 15:15. Target pehle, stop pehle, dono nahi: percent.
+/bharat-timemachine isi plan ko 10,000 baar chala kar dekho, 9:50 se 3:15 tak. history file old-day/history.json.gz hai. target pehle, stop pehle, ya dono nahi? bas teeno percent aur tool ka verdict batao, chhota jawab
 ```
 
 **English**
 
 ```text
-/bharat-timemachine Run this same plan 10,000 times, history old-day/history.json.gz, --now 19 Oct 2026 09:50 --until 15:15. Target first, stop first, neither: percent.
+/bharat-timemachine play this same plan 10,000 times, from 9:50 to 3:15. the history file is old-day/history.json.gz. target first, stop first, or neither? just the three percentages and the tool's verdict, keep it short
 ```
 
 **What we got:** Target first 17.0%, stop first 17.7%, neither 65.3%.
@@ -276,13 +276,13 @@ How is the company doing? No chart here, only its quarterly results.
 **Hindi (Hinglish, Roman letters)**
 
 ```text
-/bharat-analyst RELIANCE, --offline old-day/results. 5 quarter ki table: revenue, saal bhar ka badlaav, EBITDA margin. Ek line: kya badla?
+/bharat-analyst RELIANCE ke 5 quarter ki chhoti table banao, bas bikri, ek year mein kitni badhi, aur EBITDA margin. files old-day/results mein hain, internet mat use karna. phir ek line mein batao kya badla
 ```
 
 **English**
 
 ```text
-/bharat-analyst RELIANCE, --offline old-day/results. Table of 5 quarters: revenue, change over the year, EBITDA margin. One line: what changed?
+/bharat-analyst make a small table of 5 quarters of RELIANCE, just sales, growth over one year and EBITDA margin. the files are in old-day/results, don't use the internet. then tell me in one line what changed
 ```
 
 **What we got:** Sales up 28.6% from the same quarter a year before. EBITDA margin down from 17.7% to 17.0%.
@@ -300,13 +300,13 @@ Did not understand? Ask in your own words.
 **Hindi (Hinglish, Roman letters)**
 
 ```text
-Scanner mein 8 hi kyun match hue? Simple Hindi mein samjhao, ek example ke saath.
+scanner mein sirf 8 hi kyun match hue? simple hindi mein samjhao, ek example ke saath
 ```
 
 **English**
 
 ```text
-Why did only 8 match in the scanner? Explain in simple English, with one example.
+why did only 8 match in the scanner? explain it in simple english, with one example
 ```
 
 **What we got:** A simple answer with RELIANCE as the example: at 09:35 it was below the line, at 09:50 a candle had closed above it.
@@ -330,7 +330,7 @@ The set-up above leaves these four out.
 ## Good to know
 
 - **What we tested:** all three set-up scripts ran on a Windows PC. For the Mac script we checked only that it copies the right files. We have not tried it on a real Mac.
-- **English messages:** the video uses the Hinglish ones. The English ones are our translation, so the layout of your answer can differ.
+- **English messages:** the video uses the Hinglish ones. The English ones are our translation and we did not run them, so your answer can look different.
 - **The saved day is old Yahoo and NSE data** that comes with the tool. For fresh prices the tool asks Yahoo by program. [Yahoo's terms](https://legal.yahoo.com/us/en/yahoo/terms/otos/index.html) ask for permission before automated collecting. Read them before any live use.
 - **Never type an API key, a password or a login code into a chat.**
 - **Who made the tool:** India version by [Nawed Anjum](https://github.com/nawed1111/india-trader-skill/tree/cd9767f40241ac914cd13e2a06fd3a60b3af42d4), original by [Jake Schincariol](https://github.com/Jakeschincariol/day-trader-skill). Both are free under the MIT licence. We are not connected with them, or with Anthropic, Yahoo, NSE or Zerodha.

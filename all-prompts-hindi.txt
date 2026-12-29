@@ -6,28 +6,28 @@ Sirf seekhne ke liye, salah nahi. Password, API key ya code chat mein kabhi mat 
 Pehle setup kijiye: nifty-50-skills/README.md. Isi order mein bhejiye.
 
 1. Chart Scanner
-/bharat-scanner Purana din, file old-day/wall.json.gz, internet nahi. ORB scan do baar: 19 Oct 2026, 09:35 aur 09:50. --no-write --json. Chhoti table: time, kitne chart dekhe, kitne match.
+/bharat-scanner purane din ke 50 charts mein opening range breakout dhoondo, file old-day/wall.json.gz hai. 19 Oct 2026 ko 9:35 tak kitne match hue? aur 9:50 tak? chhoti table mein batao, internet mat use karna
 
 2. Entry Timer
-/bharat-entry RELIANCE, file old-day/chart.json. 19 Oct 2026: 09:35 par entry banti hai? Aur 09:50 par? Doosri baar --write. Chhota jawab.
+/bharat-entry RELIANCE ka chart dekho, file old-day/chart.json hai. 19 Oct 2026 ko 9:35 par entry banti thi kya? aur 9:50 par? 9:50 wali save kar lo
 
 3. Exit Planner
-/bharat-exit Isi entry ka plan: stop or-mid, target 1R, --now 19 Oct 2026 09:50, --write. Entry, stop, target, risk ek share par.
+/bharat-exit isi entry ka exit plan banao, time wahi 9:50. stop opening range ke beech mein, target utna hi door. ek share par risk kitna hai? save kar lo, chhoti table mein batao
 
 4. Budget Manager
-/bharat-budget Config example se trader/config.json banao, ek trade mein loss max 1,000 rupaye. --now 19 Oct 2026 09:51, --write. Kitne share? Charges na hote toh kitne?
+/bharat-budget ek trade mein 1,000 rupaye se zyada loss nahi chahiye, time 9:51. kitne share le sakte hain? aur charges na hote toh kitne? config nahi hai, example se bana lo aur save karo. bas chhoti table mein jawab do
 
 5. Risk Manager
-/bharat-risk Ye order check karo, --now 19 Oct 2026 09:51, --no-write. Phir copy mein ek share badhao aur dobara check. Table: quantity, loss, PASS ya BLOCK.
+/bharat-risk ye order mere rules mein hai kya? time 9:51. phir ek share badha kar dobara check karo, sirf copy mein. bas chhoti table chahiye, quantity, loss aur PASS ya BLOCK
 
 6. Time Machine
-/bharat-timemachine Isi plan ko 10,000 baar chalao, history old-day/history.json.gz, --now 19 Oct 2026 09:50 --until 15:15. Target pehle, stop pehle, dono nahi: percent.
+/bharat-timemachine isi plan ko 10,000 baar chala kar dekho, 9:50 se 3:15 tak. history file old-day/history.json.gz hai. target pehle, stop pehle, ya dono nahi? bas teeno percent aur tool ka verdict batao, chhota jawab
 
 7. Results Analyst
-/bharat-analyst RELIANCE, --offline old-day/results. 5 quarter ki table: revenue, saal bhar ka badlaav, EBITDA margin. Ek line: kya badla?
+/bharat-analyst RELIANCE ke 5 quarter ki chhoti table banao, bas bikri, ek year mein kitni badhi, aur EBITDA margin. files old-day/results mein hain, internet mat use karna. phir ek line mein batao kya badla
 
 8. Ask it yourself
-Scanner mein 8 hi kyun match hue? Simple Hindi mein samjhao, ek example ke saath.
+scanner mein sirf 8 hi kyun match hue? simple hindi mein samjhao, ek example ke saath
 
 Windows par Python nahi mile toh:
 python use karo, python3 nahi

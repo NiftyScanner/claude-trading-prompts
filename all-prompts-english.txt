@@ -6,28 +6,28 @@ For learning only, not advice. Never type a password, an API key or a code into 
 Do the set-up first: nifty-50-skills/README.md. Send them in this order.
 
 1. Chart Scanner
-/bharat-scanner Old day, file old-day/wall.json.gz, no internet. Run the ORB scan twice: 19 Oct 2026, 09:35 and 09:50. --no-write --json. Small table: time, how many charts checked, how many matched.
+/bharat-scanner find opening range breakouts in the 50 charts of an old day, the file is old-day/wall.json.gz. on 19 Oct 2026, how many matched by 9:35? and by 9:50? show me a small table, don't use the internet
 
 2. Entry Timer
-/bharat-entry RELIANCE, file old-day/chart.json. 19 Oct 2026: is there an entry at 09:35? And at 09:50? Second time --write. Short answer.
+/bharat-entry look at the RELIANCE chart, the file is old-day/chart.json. on 19 Oct 2026, was there an entry at 9:35? and at 9:50? save the 9:50 one
 
 3. Exit Planner
-/bharat-exit Plan for this same entry: stop or-mid, target 1R, --now 19 Oct 2026 09:50, --write. Entry, stop, target, risk per share.
+/bharat-exit make an exit plan for this same entry, same time 9:50. put the stop in the middle of the opening range and the target just as far away. what's the risk on one share? save it and show me a small table
 
 4. Budget Manager
-/bharat-budget Make trader/config.json from the config example, maximum loss in one trade 1,000 rupees. --now 19 Oct 2026 09:51, --write. How many shares? How many if there were no charges?
+/bharat-budget I don't want to lose more than 1,000 rupees in one trade, time 9:51. how many shares can I take? and how many if there were no charges? there is no config yet, make it from the example and save it. just give me a small table
 
 5. Risk Manager
-/bharat-risk Check this order, --now 19 Oct 2026 09:51, --no-write. Then add one share in a copy and check again. Table: quantity, loss, PASS or BLOCK.
+/bharat-risk is this order inside my rules? time 9:51. then add one share and check again, only in a copy. I just need a small table with quantity, loss and PASS or BLOCK
 
 6. Time Machine
-/bharat-timemachine Run this same plan 10,000 times, history old-day/history.json.gz, --now 19 Oct 2026 09:50 --until 15:15. Target first, stop first, neither: percent.
+/bharat-timemachine play this same plan 10,000 times, from 9:50 to 3:15. the history file is old-day/history.json.gz. target first, stop first, or neither? just the three percentages and the tool's verdict, keep it short
 
 7. Results Analyst
-/bharat-analyst RELIANCE, --offline old-day/results. Table of 5 quarters: revenue, change over the year, EBITDA margin. One line: what changed?
+/bharat-analyst make a small table of 5 quarters of RELIANCE, just sales, growth over one year and EBITDA margin. the files are in old-day/results, don't use the internet. then tell me in one line what changed
 
 8. Ask it yourself
-Why did only 8 match in the scanner? Explain in simple English, with one example.
+why did only 8 match in the scanner? explain it in simple english, with one example
 
 On Windows, if Claude cannot find Python:
 use python, not python3
