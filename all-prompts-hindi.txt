@@ -62,3 +62,16 @@ Kite MCP se logout karo, phir session status check karo.
 
 == NSE MCP ==
 Iske prompts yahan hain: https://github.com/NiftyScanner/nse-mcp-claude-prompts
+
+== BACKTEST, 5 TESTS ==
+Make the two lists first: backtest-5-tests/README.md
+
+1. base.csv ek backtest ke trades ki list hai, har trade ke points ke saath. kitni baar jeeta, kitni baar haara, aur dono ka average kitna? 3 line mein batao
+
+2. agar har trade par 1 point kharcha maan lu to total kitna bachega? hisaab ke saath, 2 line mein
+
+3. ab kharcha chhodo. sabse badi jeet hata du to total kitna bachta hai? kaunsi trade hai wo? 2 line mein
+
+4. ye kitne alag din ka data hai? aur seedha batao, kya ye rule bekaar hai? 3 line mein
+
+5. compare.csv usi rule ki list hai, bas khuli trade 3:15 ki jagah 3:00 par band hui. dono ka total kya hai, aur kaunsi ek trade sabse zyada badli? 4 line mein

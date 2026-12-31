@@ -58,3 +58,16 @@ Log out of Kite MCP, then check the session status.
 
 == NSE MCP ==
 Its prompts are here: https://github.com/NiftyScanner/nse-mcp-claude-prompts
+
+== BACKTEST, 5 TESTS ==
+Make the two lists first: backtest-5-tests/README.md
+
+1. base.csv is the list of trades of one backtest, with the points of every trade. how often did it win, how often did it lose, and what is the average of each? tell me in 3 lines
+
+2. if I take 1 point of cost for every trade, how much of the total is left? show the sum, in 2 lines
+
+3. now forget the costs. if I take out the biggest win, how much of the total is left? which trade is it? in 2 lines
+
+4. how many different days are in this data? and tell me straight, is this rule useless? in 3 lines
+
+5. compare.csv is the list of the same rule, only that a trade still open is closed at 3:00 and not at 3:15. what is the total of both, and which single trade changed the most? in 4 lines

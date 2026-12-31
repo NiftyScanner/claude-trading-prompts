@@ -10,6 +10,12 @@ The prompts and commands from our Claude trading videos, ready to copy. Every pr
 |---|---|---|
 | [NIFTY 50 with 7 free skills](https://www.youtube.com/@NiftyScannerIN) (public in January 2027) | **[nifty-50-skills](nifty-50-skills/README.md)** | Check 50 charts of an old day, plan one example trade and test its limits |
 
+### Backtesting
+
+| Video | Prompts | What you do |
+|---|---|---|
+| [Nifty backtest, 5 tests](https://www.youtube.com/@NiftyScannerIN) (public in January 2027) | **[backtest-5-tests](backtest-5-tests/README.md)** | Run one rule on 20 old days, then test its result five ways |
+
 ### Kite MCP (Claude + Zerodha)
 
 | Video | Prompts | What you do |
