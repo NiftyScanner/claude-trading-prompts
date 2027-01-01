@@ -15,6 +15,7 @@ The prompts and commands from our Claude trading videos, ready to copy. Every pr
 | Video | Prompts | What you do |
 |---|---|---|
 | [Nifty backtest, 5 tests](https://www.youtube.com/@NiftyScannerIN) (public in January 2027) | **[backtest-5-tests](backtest-5-tests/README.md)** | Run one rule on 20 old days, then test its result five ways |
+| [Free AI backtesting tool](https://www.youtube.com/@NiftyScannerIN) (public in January 2027) | **[ai-backtesting-repo](ai-backtesting-repo/README.md)** | Run a free backtest tool, let Claude write a rule, then check the result two ways |
 
 ### Kite MCP (Claude + Zerodha)
 
