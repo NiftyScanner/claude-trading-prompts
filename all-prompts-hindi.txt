@@ -75,3 +75,17 @@ Make the two lists first: backtest-5-tests/README.md
 4. ye kitne alag din ka data hai? aur seedha batao, kya ye rule bekaar hai? 3 line mein
 
 5. compare.csv usi rule ki list hai, bas khuli trade 3:15 ki jagah 3:00 par band hui. dono ka total kya hai, aur kaunsi ek trade sabse zyada badli? 4 line mein
+
+== AI BACKTESTING REPO (Claude Code) ==
+Pehle setup kijiye: ai-backtesting-repo/README.md. Checks se pehle dono lists banaiye.
+
+1. The AI skill writes a rule
+/ai-backtest NIFTY ke liye ek intraday rule banao, RSI aur trend ke saath. win rate 50% se upar, kam se kam 20 trades. Spot, lot 1. sirf 3 koshish karna. python yahan hai: .venv/Scripts/python.exe. aakhir mein 5 line mein batao
+
+Mac par .venv/Scripts/python.exe ki jagah .venv/bin/python likhiye.
+
+2. Check 1: the biggest win
+base.csv ek backtest ke trades ki list hai, har trade ke points ke saath. sabse badi jeet hata du to total kitna bachta hai? kaunsi trade hai wo? 2 line mein
+
+3. Check 2: fifteen minutes earlier
+compare.csv usi rule ki list hai, bas khuli trade 3:15 ki jagah 3:00 par band hui. dono ka total kya hai, aur kaunsi ek trade sabse zyada badli? 4 line mein
