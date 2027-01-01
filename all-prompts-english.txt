@@ -71,3 +71,17 @@ Make the two lists first: backtest-5-tests/README.md
 4. how many different days are in this data? and tell me straight, is this rule useless? in 3 lines
 
 5. compare.csv is the list of the same rule, only that a trade still open is closed at 3:00 and not at 3:15. what is the total of both, and which single trade changed the most? in 4 lines
+
+== AI BACKTESTING REPO (Claude Code) ==
+Do the set-up first: ai-backtesting-repo/README.md. Make the two lists before the checks.
+
+1. The AI skill writes a rule
+/ai-backtest make an intraday rule for NIFTY, with RSI and the trend. win rate above 50%, at least 20 trades. Spot, lot 1. only 3 tries. python is here: .venv/Scripts/python.exe. at the end tell me in 5 lines
+
+On a Mac write .venv/bin/python in place of .venv/Scripts/python.exe.
+
+2. Check 1: the biggest win
+base.csv is the list of trades of one backtest, with the points of every trade. if I take out the biggest win, how much of the total is left? which trade is it? in 2 lines
+
+3. Check 2: fifteen minutes earlier
+compare.csv is the list of the same rule, only that a trade still open is closed at 3:00 and not at 3:15. what is the total of both, and which single trade changed the most? in 4 lines
