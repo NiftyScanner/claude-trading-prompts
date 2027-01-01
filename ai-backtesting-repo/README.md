@@ -28,7 +28,7 @@ A backtest runs a rule on old data to see what would have happened. No real mone
 ## What you need
 
 - A Windows PC or a Mac. We tested on Windows only.
-- [Python 3.12](https://www.python.org/downloads/) (free, we used 3.12.10). Newer or older versions may not work with this set.
+- [Python 3.12](https://www.python.org/downloads/release/python-31210/) (free, we used 3.12.10). Newer or older versions may not work with this set.
 - [Claude Code](https://code.claude.com/docs/en/quickstart) (needs a paid Claude plan or paid API use).
 - The tool: [AI-Backtesting-Setup by Niket Ghurde](https://github.com/Nikghu/AI-Backtesting-Setup/tree/2f73d78133bbfaa5a5e596b641c221bc99f4c445) (free, MIT licence, exactly this version). We have no connection with its author.
 
